@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="未竟之章 · 网文番外盲盒概念站。正文没写的，这里接着写。——第一弹「意难平」，把小说里没写完的那一段，装进一本可以拆开的书。">
+  <meta name="theme-color" content="#17111d">
+  <meta property="og:title" content="未竟之章 · 网文番外盲盒">
+  <meta property="og:description" content="正文没写的，这里接着写。一枚吧唧，一张番外卡，一段等你拆开的后来。">
+  <title>未竟之章 · 网文番外盲盒｜第一弹「意难平」</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div id="app">
+    <header class="site-header" id="site-header"></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer" id="site-footer"></footer>
+  </div>
+
+  <!-- 角色档案 -->
+  <dialog class="modal character-modal" id="character-dialog" aria-labelledby="character-dialog-title">
+    <div class="modal__panel character-modal__panel" id="character-dialog-content"></div>
+  </dialog>
+
+  <!-- 我的藏书票抽屉 -->
+  <dialog class="drawer" id="collection-dialog" aria-labelledby="collection-dialog-title">
+    <div class="drawer__inner" id="collection-dialog-content"></div>
+  </dialog>
+
+  <!-- 确认弹窗 -->
+  <dialog class="modal confirm-modal" id="confirm-dialog" aria-labelledby="confirm-dialog-title">
+    <div class="modal__panel confirm-modal__panel">
+      <span class="confirm-modal__icon" id="confirm-dialog-icon" aria-hidden="true"></span>
+      <p class="eyebrow">PLEASE CONFIRM</p>
+      <h2 id="confirm-dialog-title">确认重置体验数据？</h2>
+      <p id="confirm-dialog-text">已拆到的角色、兑换码、投票与提名都会从本机清除，且无法恢复。</p>
+      <div class="confirm-modal__actions">
+        <button class="btn btn--outline-dark" type="button" id="confirm-cancel">先留着</button>
+        <button class="btn btn--dark" type="button" id="confirm-ok">确认重置</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript-note">「未竟之章」需要启用 JavaScript 才能拆盒、阅读与投票。请在浏览器中允许 JavaScript 后刷新页面。</div>
+  </noscript>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
